@@ -1,0 +1,15 @@
+# Rust / Tauri build output
+src-tauri/target/
+src-tauri/gen/
+
+# Build artifacts collected by build.ps1
+build-output/
+
+# Updater signing keys — NEVER commit these. The private key signs every
+# update; the public key reaches the repo only as the string inside
+# tauri.conf.json after a build.
+build-kit/keys/
+
+# Local noise
+*.log
+.DS_Store

@@ -1,0 +1,10 @@
+# Musa Clio — build output and machine-local files
+windows/src-tauri/target/
+windows/build-output/
+windows/build-kit/keys/
+android/build/
+android/.gradle/
+android/.kotlin/
+android/app/build/
+android/local.properties
+*.bak-*

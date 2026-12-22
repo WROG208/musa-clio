@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gold">#F5C542</color>
+    <color name="gold_deep">#B0841E</color>
+    <color name="silver">#C7CEDB</color>
+    <color name="ink">#050403</color>
+    <color name="ivory">#F2ECDF</color>
+    <color name="ic_background">#050403</color>
+</resources>

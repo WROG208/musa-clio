@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musa Clio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Living background: her circuit ring, turning slowly, gold aura at heart -->
+  <div class="bg" aria-hidden="true">
+    <svg class="bg-ring" viewBox="0 0 600 600" fill="none">
+      <circle cx="300" cy="300" r="284" stroke-dasharray="3 9"/>
+      <circle cx="300" cy="300" r="252" stroke-dasharray="46 16"/>
+      <circle cx="300" cy="300" r="216" stroke-dasharray="2 12"/>
+    </svg>
+    <div class="bg-aura"></div>
+  </div>
+
+  <!-- Splash: her full emblem, tap to skip -->
+  <div id="splash" title="Tap to enter">
+    <img src="assets/emblem.png" alt="Musa Clio">
+    <div class="splash-name">MUSA CLIO</div>
+    <div class="splash-sub">SHE REMEMBERS EVERYONE</div>
+  </div>
+
+  <!-- The Disk -->
+  <main id="disk-view" class="hidden">
+    <header class="topbar">
+      <div class="brand">MUSA <b>CLIO</b></div>
+      <button id="settings-btn" class="ghost-btn" type="button">SETTINGS</button>
+    </header>
+
+    <div class="disk-wrap">
+      <div id="disk">
+        <div class="ring ring-outer"></div>
+        <div class="ring ring-inner"></div>
+        <div class="hub"><img src="assets/icon.png" alt="Musa Clio"></div>
+        <!-- orbs are placed by app.js -->
+      </div>
+    </div>
+
+    <div class="sel-info">
+      <div id="sel-name" class="sel-name">NO PROFILES YET</div>
+      <div id="sel-url" class="sel-url">Tap the + orb to create your first profile</div>
+    </div>
+
+    <button id="enter-btn" class="enter-btn" type="button">ENTER</button>
+
+    <div class="theme-row">
+      <span class="theme-label">THEME</span>
+      <div class="segmented" id="theme-seg">
+        <button type="button" data-theme-mode="system">MATCH SYSTEM</button>
+        <button type="button" data-theme-mode="light">LIGHT</button>
+        <button type="button" data-theme-mode="dark">DARK</button>
+      </div>
+    </div>
+
+    <div id="profile-count" class="profile-count"></div>
+  </main>
+
+  <!-- Orb context menu -->
+  <div id="orb-menu" class="menu hidden">
+    <button type="button" data-act="open">Open</button>
+    <button type="button" data-act="edit">Edit</button>
+    <button type="button" data-act="delete" class="danger">Delete</button>
+  </div>
+
+  <!-- Create / edit profile -->
+  <div id="profile-dialog" class="dialog-back hidden">
+    <div class="dialog">
+      <h2 id="pd-title">New profile</h2>
+      <label class="field">
+        <span>Name</span>
+        <input id="pd-name" type="text" maxlength="60" placeholder="e.g. Work, Personal, Studio">
+      </label>
+      <label class="field">
+        <span>Start page</span>
+        <input id="pd-url" type="text" placeholder="https://muse.ai">
+      </label>
+      <div class="photo-row">
+        <img id="pd-photo-preview" class="photo-preview hidden" alt="">
+        <span id="pd-photo-letter" class="photo-preview letter">?</span>
+        <div class="photo-btns">
+          <button id="pd-photo-pick" type="button" class="ghost-btn">CHOOSE PHOTO</button>
+          <button id="pd-photo-remove" type="button" class="ghost-btn">REMOVE</button>
+        </div>
+      </div>
+      <p id="pd-error" class="error hidden"></p>
+      <div class="dialog-btns">
+        <button id="pd-cancel" type="button" class="ghost-btn">CANCEL</button>
+        <button id="pd-save" type="button" class="gold-btn">SAVE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings -->
+  <div id="settings-dialog" class="dialog-back hidden">
+    <div class="dialog">
+      <h2>Settings</h2>
+      <label class="field">
+        <span>Update source</span>
+        <input id="set-update-source" type="text" placeholder="https://…/latest.json — blank means no update checks">
+      </label>
+      <p class="hint">Musa Clio only looks for updates when a source is set, and only
+      ever installs an update signed with her own key. Leave blank to never check.</p>
+      <p id="set-version" class="hint"></p>
+      <p id="set-update-status" class="update-status hidden"></p>
+      <div class="dialog-btns">
+        <button id="set-check" type="button" class="ghost-btn">CHECK FOR UPDATES</button>
+        <button id="set-install" type="button" class="gold-btn hidden">INSTALL UPDATE</button>
+        <button id="set-close" type="button" class="ghost-btn">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
