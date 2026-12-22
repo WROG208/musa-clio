@@ -16,7 +16,8 @@ Sign in once per profile — they all stay signed in, side by side, and never mi
 ## What she does
 
 - **Up to 6 profiles**, each with its own name, photo, and start page (default: [muse.ai](https://muse.ai))
-- **A hard seal between profiles** — separate cookies, storage, and sessions. One profile can sign out without touching the others
+- **Preset cards** — start a new profile from a ready-made card (ChatGPT, Claude, Gemini, Grok, DeepSeek, Copilot, WhatsApp, Telegram, Instagram, Facebook, TikTok, YouTube), then edit the name and address as you like
+- **A hard seal between profiles** — separate cookies, storage, and sessions; on Android each profile also runs in **its own process** with its own data store. One profile can sign out without touching the others
 - **The disk** — your profiles live as orbs on a half-dial over a living circuit ring. Gold marks the active one; silver is structure
 - **Light and dark themes**, on both platforms
 - **Bring your own update source** — point the built-in updater at any base URL serving a `version.json` (Android) or a Tauri `latest.json` (Windows). Empty by default; she phones nowhere
@@ -37,7 +38,7 @@ Built for keeping several accounts of the same site open at once — but a profi
 
 Grab the latest build from the [Releases](https://github.com/WROG208/musa-clio/releases) page:
 
-- **Android** — `musa-clio.apk` (v1.2). Sideload it; Android will ask you to allow installs from your browser or files app
+- **Android** — `musa-clio.apk` (v1.3). Sideload it; Android will ask you to allow installs from your browser or files app
 - **Windows** — `musa-clio_1.2.1_x64-setup.exe` (v1.2.1). A portable `musa-clio.exe` is in the source tree's build output if you prefer no installer
 
 ## Build it yourself
