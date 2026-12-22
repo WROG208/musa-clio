@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="windows/dist/assets/emblem.png" alt="Musa Clio" width="520">
+  <img src="windows/dist/assets/emblem.png" alt="Musa Clio" width="820">
 </p>
 
 <h1 align="center">Musa Clio</h1>
